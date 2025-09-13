@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MindNest – Student Wellness</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8f7;
+      margin: 0;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 10px;
+      background-color: #008080;
+      color: white;
+    }
+    section {
+      margin: 20px auto;
+      max-width: 700px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #008080;
+      margin-bottom: 10px;
+    }
+    .mood-options button {
+      font-size: 24px;
+      margin: 5px;
+      padding: 10px;
+      border: none;
+      background: #e0f7f5;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    textarea, input[type="range"], input[type="number"] {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    .tips {
+      background-color: #f9fdfc;
+      padding: 10px;
+      border-left: 4px solid #008080;
+      margin-top: 10px;
+    }
+    .affirmation {
+      font-style: italic;
+      color: #444;
+      margin-top: 10px;
+      background-color: #fff8e1;
+      padding: 10px;
+      border-left: 4px solid #ffb300;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MindNest – Student Wellness Tracker</h1>
+</header>
+
+<section>
+  <h2>🌤️ Mood Check-In</h2>
+  <div class="mood-options">
+    <button>😊</button>
+    <button>😐</button>
+    <button>😔</button>
+    <button>😠</button>
+    <button>😴</button>
+  </div>
+</section>
+
+<section>
+  <h2>📝 Journal Entry</h2>
+  <label for="journal">Write about your day:</label>
+  <textarea id="journal" placeholder="Type your thoughts here..."></textarea>
+</section>
+
+<section>
+  <h2>😌 Stress Level</h2>
+  <label for="stress">Rate your stress (1 = calm, 10 = overwhelmed):</label>
+  <input type="range" id="stress" name="stress" min="1" max="10">
+</section>
+
+<section>
+  <h2>🛌 Sleep Tracker</h2>
+  <label for="sleep">Hours slept last night:</label>
+  <input type="number" id="sleep" name="sleep" min="0" max="12" placeholder="e.g. 7">
+</section>
+
+<section>
+  <h2>🙏 Gratitude Journal</h2>
+  <label for="gratitude">What are you grateful for today?</label>
+  <textarea id="gratitude" placeholder="Write one or two things..."></textarea>
+</section>
+
+<section>
+  <h2>💡 Wellness Tip</h2>
+  <div class="tips">
+    Take a 5-minute break every hour while studying. Stretch, breathe, and hydrate.
+  </div>
+</section>
+
+<section>
+  <h2>🌟 Daily Affirmation</h2>
+  <div class="affirmation">
+    “You are doing your best, and that is enough.”
+  </div>
+</section>
+
+</body>
+</html>
